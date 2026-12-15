@@ -1,15 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-light.svg" alt="Melker Häggander — AI systems, developer tools and automation; co-founder and CTO of Boringcontext UF" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-v2-light.svg" />
+    <img src="./assets/banner-v2-light.svg" alt="Melker Häggander — AI systems, developer tools and automation; co-founder and CTO of Boringcontext UF" width="100%" />
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/melkerhaggander/">LinkedIn</a> ·
-  <a href="mailto:melker@selmatore.com">Email</a> ·
-  Orust, Sweden
 </p>
 
 ## About me
@@ -17,6 +11,8 @@
 I'm a technology student at Nösnäsgymnasiet (Information & Media Technology, 24TEI) and co-founder & CTO of **Boringcontext UF**, a private cloud memory for AI assistants over MCP. I work on the memory layer using TypeScript and Supabase.
 
 I like building practical AI systems, reliable backends and developer tools. I value logical thinking, reproducible workflows and clean technical implementation.
+
+[LinkedIn](https://www.linkedin.com/in/melkerhaggander/) · [Email](mailto:melker@selmatore.com) · Orust, Sweden
 
 ### Projects
 
