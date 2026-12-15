@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="title desc">
+  <title id="title">Melker Häggander</title>
+  <desc id="desc">AI systems, developer tools, automation. Co-founder and CTO at Boringcontext UF.</desc>
+  <style>
+    .accent-mark { animation: breathe 5s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .accent-mark { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="898" height="182" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="32" y="35" font-size="13" font-weight="600" fill="#a4bfd4">Developer / Builder</text>
+    <text x="30" y="82" font-size="42" font-weight="650" fill="#e6edf3">Melker Häggander</text>
+    <text x="32" y="112" font-size="16" fill="#a6afb9">AI systems · Developer tools · Automation</text>
+    <path d="M32 130H548" stroke="#30363d"/>
+    <text x="32" y="154" font-size="13" font-weight="500" fill="#a6afb9">Co-founder &amp; CTO / Boringcontext UF</text>
+    <g aria-hidden="true">
+      <rect x="720" y="34" width="148" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+      <text x="794" y="97" text-anchor="middle" font-size="42" font-weight="650" letter-spacing="-2" fill="#e6edf3">MH</text>
+      <path class="accent-mark" d="M770 116H818" stroke="#a4bfd4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

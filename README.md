@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Melker Häggander — AI systems, developer tools and automation" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner.svg" />
+    <img src="./assets/profile-banner.svg" alt="Melker Häggander — AI systems, developer tools and automation" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -25,14 +29,18 @@ I like building practical AI systems, reliable backends and developer tools. I v
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&perline=13" alt="Python, TypeScript, FastAPI, Supabase, Vercel, C#, .NET, Unity, HTML, CSS, Bootstrap, Git and Linux" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&amp;perline=13&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&amp;perline=13&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&amp;perline=13&amp;theme=light" alt="Python, TypeScript, FastAPI, Supabase, Vercel, C#, .NET, Unity, HTML, CSS, Bootstrap, Git and Linux" />
+  </picture>
 </p>
 
 **AI & backend:** LLM pipelines, MCP, n8n, Pydantic, APIs and data pipelines.  
 **Software & web:** C#/.NET, Unity, responsive web development and debugging.  
 **Foundations:** IPv4/IPv6, DHCP, DNS, Linux, virtualization and Git.
 
-## Developer telemetry
+## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-dark.svg" />
