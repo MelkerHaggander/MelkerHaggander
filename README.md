@@ -43,17 +43,17 @@ I like building practical AI systems, reliable backends and developer tools. I v
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-light.svg" />
-  <img alt="GitHub activity, public repository statistics and primary languages" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v2-light.svg" />
+  <img alt="GitHub activity, public repository statistics and primary languages" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v2-light.svg" width="100%" />
 </picture>
 
 ## Contribution snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-light.svg" />
-  <img alt="Animated snake eating GitHub contribution cells" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-v2-light.svg" />
+  <img alt="Animated snake eating GitHub contribution cells" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-v2-light.svg" width="100%" />
 </picture>
 
 <sub>Generated from GitHub data and refreshed daily. Language counts are based on primary languages of public, owned, non-fork repositories.</sub>
