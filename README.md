@@ -39,9 +39,9 @@ I like building practical AI systems, reliable backends and developer tools. I v
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v2-light.svg" />
-  <img alt="GitHub activity, public repository statistics and primary languages" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v2-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v3-light.svg" />
+  <img alt="GitHub activity, public repository statistics and primary languages" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-v3-light.svg" width="100%" />
 </picture>
 
 ## Contribution snake
@@ -52,7 +52,7 @@ I like building practical AI systems, reliable backends and developer tools. I v
   <img alt="Animated snake eating GitHub contribution cells" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-v2-light.svg" width="100%" />
 </picture>
 
-<sub>Generated from GitHub data and refreshed daily. Language counts are based on primary languages of public, owned, non-fork repositories.</sub>
+<sub>Generated from the public GitHub contribution calendar and repository data; refreshed daily. Repository and star counts include public owned forks. Language percentages use GitHub-reported code bytes from public owned non-fork repositories.</sub>
 
 <p align="center">
   <a href="https://github.com/MelkerHaggander/MelkerHaggander/actions/workflows/profile.yml"><img src="https://github.com/MelkerHaggander/MelkerHaggander/actions/workflows/profile.yml/badge.svg" alt="Profile visuals workflow status" /></a>
