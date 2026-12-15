@@ -56,7 +56,6 @@ jobs:
         run: node scripts/profile-dashboard.mjs --self-test
       - name: Generate activity and language cards
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
         run: node scripts/profile-dashboard.mjs "$PROFILE_LOGIN"
       - name: Validate generated and static SVGs
@@ -98,7 +97,7 @@ jobs:
             files+=(snake-v2-light.svg snake-v2-dark.svg)
           fi
           if [[ "$DASHBOARD_RESULT" == success ]]; then
-            files+=(dashboard-v2-light.svg dashboard-v2-dark.svg)
+            files+=(dashboard-v3-light.svg dashboard-v3-dark.svg)
           fi
           for file in "${files[@]}"; do
             test -s "$ASSET_DIR/$file"
