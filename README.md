@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner.svg" />
-    <img src="./assets/profile-banner.svg" alt="Melker Häggander — AI systems, developer tools and automation" width="100%" />
-  </picture>
+  <img src="./assets/profile-banner.webp" alt="Melker Häggander — Developer, AI Engineer and CTO" width="100%" />
 </p>
 
 <p align="center">

@@ -29,8 +29,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/snake/snake-light.svg?palette=github-light&color_snake=%2329465b&color_dots=%23e8ebee,%23c8dfd0,%239bbda7,%2368997b,%233e7054
-            dist/snake/snake-dark.svg?palette=github-dark&color_snake=%23c4d6e4&color_dots=%2321262d,%23243a30,%23345641,%23477b5c,%236c9e7e
+            dist/snake/snake-light.svg?palette=github-light&color_snake=%23242424
+            dist/snake/snake-dark.svg?palette=github-dark&color_snake=%23e6edf3&color_dots=%23161b22,%230e4429,%23006d32,%2326a641,%2339d353
       - name: Upload snake graphics
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:

@@ -16,8 +16,8 @@ function summarize(calendar,repos){
 }
 const esc=s=>String(s).replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[v]));
 const themes={
-  light:{bg:'#ffffff',panel:'#f6f8fa',border:'#d0d7de',text:'#24292f',muted:'#57606a',accent:'#3e607b',track:'#dce2e8'},
-  dark:{bg:'#0d1117',panel:'#161b22',border:'#30363d',text:'#e6edf3',muted:'#a6afb9',accent:'#a4bfd4',track:'#30363d'},
+  light:{bg:'#ffffff',panel:'#fafafa',border:'#d0d7de',text:'#171717',muted:'#595959',accent:'#262626',track:'#eaeaea'},
+  dark:{bg:'#0a0a0a',panel:'#111111',border:'#303030',text:'#ededed',muted:'#a1a1a1',accent:'#d4d4d4',track:'#303030'},
 };
 function render(d,theme){
   const c=themes[theme];
