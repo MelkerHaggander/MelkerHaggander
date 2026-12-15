@@ -1,52 +1,55 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Melker
-===============================================================================================================================
-Student · Co-founder & CTO @ Boringcontext UF · Python, TypeScript, LLMs & MCP
--------------------------------------------------------------------------------------
-
-Student at Nösnäsgymnasiet (Technology Programme, IT) who builds AI tools. Co-founder and CTO of
-Boringcontext UF, a private cloud memory for AI assistants over MCP, where I own the memory layer
-(TypeScript, Supabase). Before that I built the Python and FastAPI backend of Stock Signal, an LLM
-pipeline that turns company news into briefings, and Reddit Problem Finder, which clusters forum
-data to find recurring problems.
-
-What I work with:
-
-- Python and TypeScript: backends and data pipelines (FastAPI, Pydantic, Supabase)
-- LLMs and MCP: LLM pipelines, AI tools and automation with n8n
-- C# / .NET: object-oriented programming and debugging in Visual Studio
-- Game development in Unity (component-based architecture, physics, interaction logic)
-- Web development: HTML5, CSS3, Bootstrap (responsive, layout-driven)
-- Foundations: networking (IPv4/IPv6, DHCP, DNS), Linux, virtualization, Git
-
-I value logical thinking, reproducible workflows, and clean technical implementation.
-This profile reflects ongoing experiments, structured learning, and iterative skill
-development.
-
-* 🌍  Based on Orust, Sweden
-* 🚀  Building Boringcontext UF: private memory for AI assistants over MCP
-* 🎓  Studying IT (Information & Media Technology) at Nösnäsgymnasiet (24TEI)
-* 🧠  Currently deepening my web development skills
-* ✉️  Reach me at [melker@selmatore.com](mailto:melker@selmatore.com)
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="40" height="40" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40" /></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="40" height="40" /></a>
-<a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=supabase" alt="Supabase" title="Supabase" width="40" height="40" /></a>
-<a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" title="Vercel" width="40" height="40" /></a>
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" width="40" height="40" /></a>
-<a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" title=".NET" width="40" height="40" /></a>
-<a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity" width="40" height="40" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="40" height="40" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="40" height="40" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" title="Bootstrap" width="40" height="40" /></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40" /></a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="40" height="40" /></a>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Melker Häggander — AI systems, developer tools and automation" width="100%" />
 </p>
 
-### Socials
+<p align="center">
+  <a href="https://www.linkedin.com/in/melkerhaggander/">LinkedIn</a> ·
+  <a href="mailto:melker@selmatore.com">Email</a> ·
+  Orust, Sweden
+</p>
 
-<p align="left">
-<a href="https://github.com/MelkerHaggander" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a>
-<a href="https://www.linkedin.com/in/melkerhaggander/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /></a>
+## About me
+
+I'm a technology student at Nösnäsgymnasiet (Information & Media Technology, 24TEI) and co-founder & CTO of **Boringcontext UF**, a private cloud memory for AI assistants over MCP. I work on the memory layer using TypeScript and Supabase.
+
+I like building practical AI systems, reliable backends and developer tools. I value logical thinking, reproducible workflows and clean technical implementation.
+
+### Projects
+
+| Project | Focus |
+| --- | --- |
+| **Boringcontext UF** | Private AI memory, MCP and a TypeScript/Supabase memory layer |
+| **Stock Signal** | Python/FastAPI backend and LLM pipeline for company-news briefings |
+| **Reddit Problem Finder** | Clustering forum data to identify recurring problems |
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&perline=13" alt="Python, TypeScript, FastAPI, Supabase, Vercel, C#, .NET, Unity, HTML, CSS, Bootstrap, Git and Linux" />
+</p>
+
+**AI & backend:** LLM pipelines, MCP, n8n, Pydantic, APIs and data pipelines.  
+**Software & web:** C#/.NET, Unity, responsive web development and debugging.  
+**Foundations:** IPv4/IPv6, DHCP, DNS, Linux, virtualization and Git.
+
+## Developer telemetry
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-light.svg" />
+  <img alt="GitHub activity, public repository statistics and primary languages" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/dashboard-light.svg" width="100%" />
+</picture>
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-light.svg" />
+  <img alt="Animated snake eating GitHub contribution cells" src="https://raw.githubusercontent.com/MelkerHaggander/MelkerHaggander/profile-assets/snake-light.svg" width="100%" />
+</picture>
+
+<sub>Generated from GitHub data and refreshed daily. Language counts are based on primary languages of public, owned, non-fork repositories.</sub>
+
+<p align="center">
+  <a href="https://github.com/MelkerHaggander/MelkerHaggander/actions/workflows/profile.yml"><img src="https://github.com/MelkerHaggander/MelkerHaggander/actions/workflows/profile.yml/badge.svg" alt="Profile visuals workflow status" /></a>
 </p>
