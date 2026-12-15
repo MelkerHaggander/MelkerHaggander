@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-labelledby="title desc">
+  <title id="title">Melker Häggander</title>
+  <desc id="desc">AI systems, developer tools and automation. Co-founder and CTO of Boringcontext UF.</desc>
+  <rect x="0.5" y="0.5" width="899" height="159" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="32" y="67" font-size="40" font-weight="650" letter-spacing="-1.2" fill="#171717">Melker Häggander</text>
+    <text x="34" y="99" font-size="17" font-weight="400" fill="#595959">AI systems · Developer tools · Automation</text>
+    <path d="M34 121H866" stroke="#d0d7de"/>
+    <text x="34" y="142" font-size="12" font-weight="500" fill="#595959">Co-founder &amp; CTO · Boringcontext UF</text>
+    <text x="866" y="142" text-anchor="end" font-size="12" fill="#595959">Orust, Sweden</text>
+  </g>
+</svg>

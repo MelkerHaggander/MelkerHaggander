@@ -16,20 +16,21 @@ function summarize(calendar,repos){
 }
 const esc=s=>String(s).replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[v]));
 const themes={
-  light:{bg:'#ffffff',panel:'#fafafa',border:'#d0d7de',text:'#171717',muted:'#595959',accent:'#262626',track:'#eaeaea'},
-  dark:{bg:'#0a0a0a',panel:'#111111',border:'#303030',text:'#ededed',muted:'#a1a1a1',accent:'#d4d4d4',track:'#303030'},
+  light:{"bg":"#ffffff","text":"#171717","muted":"#595959","border":"#d0d7de","panel":"#fafafa","accent":"#262626","track":"#eaeaea"},
+  dark:{"bg":"#0d1117","text":"#f0f6fc","muted":"#a0a9b5","border":"#30363d","panel":"#161b22","accent":"#e6edf3","track":"#30363d"},
 };
 function render(d,theme){
   const c=themes[theme];
   const fmt=n=>n.toLocaleString('en-US');
   const text=(x,y,s,size=13,color=c.muted,weight=400,anchor='start')=>'<text x="'+x+'" y="'+y+'" fill="'+color+'" font-size="'+size+'" font-weight="'+weight+'" text-anchor="'+anchor+'">'+esc(s)+'</text>';
-  const rect=(x,y,w,h,fill,rx=8,stroke='none')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'" stroke="'+stroke+'"/>';
+  const rect=(x,y,w,h,fill,rx=4,stroke='none')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'" stroke="'+stroke+'"/>';
+  const rule=(x1,y1,x2,y2)=>'<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+c.border+'" fill="none"/>';
   const stats=[['Contributions',d.total],['Active days',d.active],['Public source repos',d.repos],['Stars on those repos',d.stars]];
-  const cards=stats.map(([label,value],i)=>{const x=28+i*216;return rect(x,69,196,76,c.panel,8,c.border)+text(x+14,92,label,13)+text(x+14,128,fmt(value),27,c.text,650)}).join('');
+  const cards=stats.map(([label,value],i)=>{const x=28+i*218;return (i?rule(x-14,70,x-14,131):'')+text(x,86,label,13)+text(x,119,fmt(value),30,c.text,650)}).join('');
   const peak=Math.max(0,...d.weeks),max=Math.max(1,peak);
-  const bars=d.weeks.map((n,i)=>{const x=44+i*31.5,h=n?Math.max(3,Math.round(n/max*74)):3;return '<g><title>'+fmt(n)+' contributions</title>'+rect(x,274-h,22,h,n?c.accent:c.track,3)+'</g>'}).join('');
-  const langs=d.languages.map(([name,count],i)=>{const y=205+i*20,w=Math.round(count/Math.max(1,d.languageTotal)*154);return '<g><title>'+esc(name)+': '+fmt(count)+' repositories</title>'+text(480,y,name.length>17?name.slice(0,16)+'…':name,12,c.text,500)+rect(628,y-9,154,7,c.track,3)+rect(628,y-9,Math.max(1,w),7,c.accent,3)+text(851,y,fmt(count),12,c.muted,500,'end')+'</g>'}).join('')||text(480,212,'No primary languages reported.');
-  return '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc"><title id="title">GitHub activity dashboard</title><desc id="desc">'+esc(fmt(d.total)+' contributions, '+fmt(d.active)+' active days, '+fmt(d.repos)+' public non-fork repositories, '+fmt(d.stars)+' stars. Longest streak '+d.longest+' days.')+'</desc><g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">'+rect(1,1,898,338,c.bg,12,c.border)+text(28,33,'GitHub activity',19,c.text,650)+text(28,53,'365-day activity · GitHub API',12)+text(872,33,'Updated '+d.asOf,12,c.muted,500,'end')+cards+rect(28,158,412,147,c.panel,8,c.border)+text(44,179,'Contributions · Last 12 weeks',13,c.text,600)+text(424,179,'Peak '+fmt(peak),11,c.muted,500,'end')+'<path d="M44 275H424" stroke="'+c.border+'"/>'+bars+text(44,292,'Longest streak: '+fmt(d.longest)+' days',11)+rect(464,158,408,147,c.panel,8,c.border)+text(480,179,'Primary languages · Public repos',13,c.text,600)+langs+text(28,325,'Public, owned, non-fork repositories · languages counted by repository, not lines of code',11)+text(872,325,'Refreshed daily',11,c.muted,500,'end')+'</g></svg>\n';
+  const bars=d.weeks.map((n,i)=>{const x=28+i*32.5,h=n?Math.max(3,Math.round(n/max*74)):0;return '<g><title>'+fmt(n)+' contributions</title>'+(n?rect(x,252-h,22,h,c.accent,2):'')+'</g>'}).join('');
+  const langs=d.languages.map(([name,count],i)=>{const y=192+i*21,w=Math.round(count/Math.max(1,d.languageTotal)*164);return '<g><title>'+esc(name)+': '+fmt(count)+' repositories</title>'+text(478,y,name.length>17?name.slice(0,16)+'…':name,12,c.text,500)+rect(628,y-9,164,7,c.track,2)+rect(628,y-9,Math.max(1,w),7,c.accent,2)+text(872,y,fmt(count),12,c.muted,500,'end')+'</g>'}).join('')||text(478,192,'No primary languages reported.');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc"><title id="title">GitHub activity dashboard</title><desc id="desc">'+esc(fmt(d.total)+' contributions, '+fmt(d.active)+' active days, '+fmt(d.repos)+' public non-fork repositories, '+fmt(d.stars)+' stars. Longest streak '+d.longest+' days.')+'</desc><g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">'+rect(0.5,0.5,899,319,c.bg,8,c.border)+text(28,31,'Activity overview',18,c.text,650)+text(28,50,'Last 365 days · GitHub API',12)+text(872,31,'Updated '+d.asOf,12,c.muted,500,'end')+rule(28,60,872,60)+cards+rule(28,142,872,142)+rule(450,154,450,281)+text(28,165,'Contributions · Last 12 weeks',13,c.text,600)+text(422,165,'Peak '+fmt(peak),11,c.muted,500,'end')+rule(28,253,422,253)+bars+text(28,276,'Longest streak: '+fmt(d.longest)+' days',12)+text(478,165,'Primary languages · Public repos',13,c.text,600)+langs+rule(28,290,872,290)+text(28,308,'Public, owned, non-fork repositories · languages counted by repository, not lines of code',11)+text(872,308,'Refreshed daily',11,c.muted,500,'end')+'</g></svg>\n';
 }
 async function graphql(query,variables){
   if(!process.env.GITHUB_TOKEN)throw new Error('GITHUB_TOKEN is required');
@@ -82,6 +83,6 @@ if(process.argv.includes('--self-test')){
 }else{
   const login=process.argv[2];if(!login||!/^[a-zA-Z0-9-]+$/.test(login))throw new Error('Usage: node scripts/profile-dashboard.mjs <github-login>');
   const data=await getData(login);await mkdir('dist/dashboard',{recursive:true});
-  for(const theme of ['light','dark'])await writeFile('dist/dashboard/dashboard-'+theme+'.svg',render(data,theme));
+  for(const theme of ['light','dark'])await writeFile('dist/dashboard/dashboard-v2-'+theme+'.svg',render(data,theme));
   console.log('Generated dashboard SVGs');
 }

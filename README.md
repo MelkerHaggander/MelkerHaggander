@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-banner.webp" alt="Melker Häggander — Developer, AI Engineer and CTO" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner-light.svg" alt="Melker Häggander — AI systems, developer tools and automation; co-founder and CTO of Boringcontext UF" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -26,9 +30,9 @@ I like building practical AI systems, reliable backends and developer tools. I v
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&amp;perline=13&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&amp;perline=13&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,fastapi,supabase,vercel,cs,dotnet,unity,html,css,bootstrap,git,linux&amp;perline=13&amp;theme=light" alt="Python, TypeScript, FastAPI, Supabase, Vercel, C#, .NET, Unity, HTML, CSS, Bootstrap, Git and Linux" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img src="./assets/tech-stack-light.svg" alt="Python, TypeScript, FastAPI, Supabase, Vercel, C#, .NET, Unity, HTML, CSS, Bootstrap, Git and Linux" width="742" />
   </picture>
 </p>
 
