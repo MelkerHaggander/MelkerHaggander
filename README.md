@@ -30,14 +30,14 @@ I like building practical AI systems, reliable backends and developer tools. I v
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-    <img src="./assets/tech-stack-light.svg" alt="Python, TypeScript, FastAPI, Supabase, Vercel, C#, .NET, Unity, HTML, CSS, Bootstrap, Git and Linux" width="742" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-v2-light.svg" />
+    <img src="./assets/tech-stack-v2-light.svg" alt="Python, FastAPI, Supabase, Vercel, C#, Unity, HTML, CSS, Bootstrap, Git and Linux" width="626" />
   </picture>
 </p>
 
-**AI & backend:** LLM pipelines, MCP, n8n, Pydantic, APIs and data pipelines.  
-**Software & web:** C#/.NET, Unity, responsive web development and debugging.  
+**AI & backend:** LLM pipelines, MCP, n8n, APIs and data pipelines.  
+**Software & web:** C#, Unity, responsive web development and debugging.  
 **Foundations:** IPv4/IPv6, DHCP, DNS, Linux, virtualization and Git.
 
 ## GitHub activity
