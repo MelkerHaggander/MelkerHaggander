@@ -48,7 +48,7 @@ A skill for Claude. Say what you want to learn, and Claude writes a complete stu
 [Open a finished guide](https://melkerhaggander.github.io/study/examples/python-functions.html)
 
 <!-- study-version:start -->
-Latest version: unknown
+Latest version: [1.0.0](https://github.com/MelkerHaggander/study/releases/tag/v1.0.0), 23 December 2026
 <!-- study-version:end -->
 
 `Python` `JavaScript` `MIT license`<br clear="right" />
