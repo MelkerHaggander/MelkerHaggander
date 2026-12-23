@@ -18,7 +18,7 @@ You can reach me by [email](mailto:melker@selmatore.com) or on [LinkedIn](https:
     <source media="(max-width: 1159px) and (prefers-color-scheme: dark)" srcset="./assets/study-guide-dark.png" width="1320" />
     <source media="(max-width: 1159px)" srcset="./assets/study-guide-light.png" width="1320" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/study-guide-dark.png" />
-    <img src="./assets/study-guide-light.png" alt="Part of a study guide on Python functions, with a table and a diagram" width="440" align="right" vspace="12" />
+    <img src="./assets/study-guide-light.png" alt="Part of a study guide on Python functions, with a table and a diagram" width="440" align="right" />
   </picture>
 </a>
 
