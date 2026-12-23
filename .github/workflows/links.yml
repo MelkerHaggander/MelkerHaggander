@@ -1,0 +1,32 @@
+# Checks the links and pictures in the README every Monday and when they change.
+# On main a dead link becomes an issue, which closes itself when the link works again.
+name: Links
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  push:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - ".github/scripts/check_links.py"
+      - ".github/workflows/links.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: links-${{ github.ref }}
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/scripts/check_links.py README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SYNC_ISSUE: ${{ github.ref == 'refs/heads/main' }}

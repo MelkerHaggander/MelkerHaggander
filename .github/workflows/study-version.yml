@@ -1,0 +1,33 @@
+# Keeps the Study version in the README up to date. Looks once a day and commits only when the line has changed.
+name: Study version
+
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  push:
+    paths:
+      - ".github/scripts/study_version.py"
+      - ".github/workflows/study-version.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: study-version
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/scripts/study_version.py README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit if the line changed
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update the Study version in the README"
+          git push
