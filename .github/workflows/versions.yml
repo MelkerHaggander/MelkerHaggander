@@ -1,19 +1,19 @@
-# Keeps the Study version in the README up to date. Looks once a day and commits only when the line has changed.
-name: Study version
+# Keeps the project versions in the README up to date. Looks once a day and commits only when a line has changed.
+name: Versions
 
 on:
   schedule:
     - cron: "41 4 * * *"
   push:
     paths:
-      - ".github/scripts/study_version.py"
-      - ".github/workflows/study-version.yml"
+      - ".github/scripts/versions.py"
+      - ".github/workflows/versions.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency: study-version
+concurrency: versions
 
 jobs:
   update:
@@ -21,13 +21,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - run: python3 .github/scripts/study_version.py README.md
+      - run: python3 .github/scripts/versions.py README.md
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Commit if the line changed
+      - name: Commit if a line changed
         run: |
           if git diff --quiet; then echo "Nothing to commit"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update the Study version in the README"
+          git commit -am "Update the project versions in the README"
           git push
